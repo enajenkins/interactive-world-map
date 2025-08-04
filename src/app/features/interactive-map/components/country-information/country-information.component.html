@@ -1,0 +1,32 @@
+<div class="country-information-column">
+    <div class="content-section">
+        <h1>Interactive World Map</h1>
+        <p>Click on a country to see facts and statistics</p>
+        <div class="countr-details" *ngIf="country">
+            <img [src]="country.flagUrl" alt="{{ country.name }} flag" class="country-flag">
+            <h2>{{ country.name }}</h2>
+            <ul>
+                <li>Capital: {{ country.capital }}</li>
+                <li>Region: {{ country.region }}</li>
+                <li>Income Level: {{ country.incomeLevel }}</li>
+                <li>Area: {{ country.area }}</li>
+                <li>Population: {{ country.population }}</li>
+                <li>Languages: {{ country.languages }}</li>
+                <li>Longitude: {{ country.longitude }}</li>
+                <li>Latitude: {{ country.latitude }}</li>
+                <li>Currency Code: {{ country.currencyCode }}</li>
+            </ul>
+        </div>
+        <div *ngIf="!country">
+            <p>No country selected</p>
+        </div>
+    </div>
+    <div class="citations-section">
+        <h2>Citations and Resources:</h2>
+        <p>Attribution</p>
+        <p>Author: Al MacDonald <a href="https://commons.wikimedia.org/wiki/File:World_map_-_low_resolution.svg">(Original artwork)</a></p>
+        <p>Editor: Fritz Lekschas <a href="https://github.com/flekschas/simple-world-map">Link to Repo</a></p>
+        <p>License: Creative Commons Attribution-ShareAlike 3.0 Unported <a href="https://github.com/flekschas/simple-world-map/blob/master/LICENSE">Link to License</a></p>
+        <p>Flag Images: <a href="https://flagcdn.com/">Flag CDN</a></p>
+    </div>
+</div>

@@ -1,0 +1,67 @@
+@import url('https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&display=swap');
+h1, h2, h3, h4, h5, h6, p, a, ul, li {
+  font-family: "Raleway", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  margin: 0.25em 0;
+}
+
+h1, h2, h3 {
+  font-weight: 600;
+}
+
+ul {
+  margin-left: 16px;  
+}
+
+.country-information-column {
+    // background-color: #f9f9f9;
+    // border: 1px solid #eee;
+    // border-radius: 4px;
+    font-size: .8rem;
+    display: flex;
+    flex-direction: column;
+    height: 100vh; 
+    min-height: 100vh; 
+    padding: 16px;
+    // margin: 16px 0;
+    color: white
+}
+
+.country-information-column h2 {
+    margin-top: 0;
+}
+
+.country-information-column p {
+    margin: 8px 0;
+}
+
+.country-information-column .country-flag {
+    max-width: 90%;
+    max-height: 165px;
+    vertical-align: middle;
+    margin: 20px 0px;
+    box-shadow: 3px 3px 6px 3px rgba(0, 0, 0, 0.5);
+}
+
+.country-details {
+    margin-top: 2em;
+    display: inline-block;
+    vertical-align: top;
+    max-width: calc(100% - 120px);
+}
+
+.content-section {
+    flex: 1; // Takes up available space
+}
+
+.citations-section {
+    font-size: .7rem;
+    margin-top: auto; // Pushes to bottom
+}
+
+.citations-section a {
+    font-weight: 700;
+    color: #fff;
+}

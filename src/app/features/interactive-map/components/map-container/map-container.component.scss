@@ -1,0 +1,34 @@
+/*
+  Sets up the overall layout and sizing
+  Provides the main structural container
+  Handles the general positioning and dimensions
+*/
+
+
+.app-container {
+  height: 100vh;
+  overflow: hidden;
+  background-color: #005f99; // SteelBlue, #0077be, #009dc4, #1E90FF, or #005f99
+}
+
+.container {
+  display: flex;
+  height: 100%;
+}
+
+.sidebar {
+  width: 300px;
+  // border-right: 1px solid #ddd;
+  overflow-y: auto;
+}
+
+.main {
+  flex: 1;
+  overflow: hidden;
+}
+
+.map-container {
+  width: 100%;
+  height: 100vh; /* or whatever height you want */
+}
+

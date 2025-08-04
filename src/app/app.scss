@@ -1,0 +1,40 @@
+/*
+  Purpose: Global styles for the main app component
+  Usage: Referenced in app.ts styleUrls
+  Content: Layout styles for the app container
+*/
+
+.app-container {
+  display: flex;
+  flex-direction: row;
+  gap: 1rem;
+  padding: 1rem;
+}
+
+
+/* app.scss */
+
+.container {
+  display: flex;
+  height: 100vh;
+  width: 100vw;
+  overflow: hidden;
+}
+
+.sidebar {
+  width: 30%;
+  // padding: 1rem;
+  // background-color: #f8f9fa; // light background for info
+  overflow-y: auto;
+  // box-shadow: 2px 0 5px rgba(0, 0, 0, 0.1);
+}
+
+.main {
+  width: 70%;
+  // padding: 1rem;
+  // background-color: #0077be; // blue map background
+  // display: flex;
+  align-items: center;
+  justify-content: center;
+}
+

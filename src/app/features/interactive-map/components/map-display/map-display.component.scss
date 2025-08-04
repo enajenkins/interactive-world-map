@@ -1,0 +1,179 @@
+/*
+  Specifically manages SVG content
+  Handles SVG-specific styling and behavior
+  Provides precise control over how the SVG scales and positions
+*/
+
+.svg-container {
+    // background-color: transparent;
+    height: 100vh;
+    margin: auto;
+}
+
+svg {
+    width: 100%;
+    height: 100%;
+    display: block;
+    // object-fit: contain; // Maintains aspect ratio, fits within container
+    // border: 1px solid black;
+}
+
+svg path {
+    cursor: pointer;
+    transition: fill 0.2s;
+}
+
+// Active country styles
+svg path.country-active,
+svg g.country-group.country-active {
+    fill: white; /* Highlight on hover */
+}
+
+// When a group is active, style all its child paths
+svg g.country-group.country-active path {
+  fill: white !important;
+//   stroke: #333 !important;
+//   stroke-width: 2px !important;
+}
+
+// Hover effects for groups and paths
+svg path:hover,
+svg g.country-group:hover path {
+  fill: black !important;
+  cursor: pointer;
+}
+
+// Ensure country groups are clickable
+svg g[id] {
+  cursor: pointer;
+}
+
+#africa {
+    fill: orange; /* Default color for continents */
+    transition: fill 0.2s;
+}
+
+#asia {
+    fill: yellow; /* Default color for continents */
+    transition: fill 0.2s;
+}
+
+#europe {
+    fill: blue; /* Default color for continents */
+    transition: fill 0.2s;
+}
+
+#north_america {
+    fill: green; /* Default color for continents */
+    transition: fill 0.2s;
+}
+
+#south_america {
+    fill: purple; /* Default color for continents */
+    transition: fill 0.2s;
+}
+
+#oceania {
+    fill: red; /* Default color for continents */
+    transition: fill 0.2s;
+}
+
+#antarctica {
+    fill: white; /* Default color for continents */
+    transition: fill 0.2s;
+}
+
+#caribbean {
+    fill: cyan; /* Default color for continents */
+    transition: fill 0.2s;
+}
+
+#central_america {
+    fill: fuchsia; /* Default color for continents */
+    transition: fill 0.2s;
+}
+#middle_east {
+    fill: pink; /* Default color for continents */
+    transition: fill 0.2s;
+}
+
+
+// Tooltip styles
+.country-tooltip {
+  position: fixed; // Fixed positioning relative to viewport
+  z-index: 1000;
+  background: white;
+  border: 2px solid #333;
+  border-radius: 8px;
+  padding: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+  max-width: 250px;
+  min-width: 200px; // Ensure consistent width for calculations
+  font-family: Arial, sans-serif;
+  pointer-events: auto;
+  
+  // Ensure tooltip doesn't cause horizontal scrollbars
+  box-sizing: border-box;
+  
+  // Add smooth transition for position changes
+  transition: left 0.1s ease-out, top 0.1s ease-out;
+}
+
+.tooltip-content {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.country-flag {
+    width: 40px;
+    height: auto;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    flex-shrink: 0;
+}
+
+.country-info {
+    flex: 1;
+}
+
+.country-name {
+    margin: 0 0 4px 0;
+    font-size: 16px;
+    font-weight: bold;
+    color: #333;
+}
+
+.country-code {
+    margin: 0;
+    font-size: 12px;
+    color: #666;
+    text-transform: uppercase;
+}
+
+.close-tooltip {
+    position: absolute;
+    top: 4px;
+    right: 8px;
+    background: none;
+    border: none;
+    font-size: 18px;
+    font-weight: bold;
+    color: #666;
+    cursor: pointer;
+    padding: 0;
+    line-height: 1;
+    width: 20px;
+    height: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.close-tooltip:hover {
+    color: #333;
+    background-color: #f0f0f0;
+    border-radius: 50%;
+}
+
+
